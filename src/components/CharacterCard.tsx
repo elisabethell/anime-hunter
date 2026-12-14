@@ -1,11 +1,11 @@
 import {
-    Pressable,
-    StyleSheet,
-    Text,
-    View,
+  Pressable,
+  StyleSheet,
+  Text,
+  View,
 } from "react-native";
 
-import { Character } from "../types/character";
+import { Character } from "../../types/character";
 
 interface CharacterCardProps {
   character: Character;
